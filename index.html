@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover local volunteer opportunities and help your community thrive.">
+    <title>ServeHub | Find Volunteer Opportunities</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <h1>ServeHub</h1>
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#opportunities">Find Opportunities</a>
+            <a href="#volunteers">Volunteers</a>
+        </nav>
+    </header>
+
+    <main class="container" id="dashboard">
+        
+        <section class="welcome">
+            <p class="welcome-label">YOUR COMMUNITY. YOUR IMPACT.</p>
+
+            <h2>Small Actions.<br>Big Differences.</h2>
+
+            <p>
+                Make a difference in your community. Discover meaningful
+                volunteer opportunities, connect with local organizations,
+                and turn your time into positive change.
+            </p>
+
+            <div class="welcome-actions">
+                <a class="primary-link" href="#opportunities">
+                    Find Opportunities
+                </a>
+
+                <a class="secondary-link" href="#organization-account">
+                    I'm an Organization
+                </a>
+            </div>
+
+            <p class="welcome-note">
+                Find your cause. Meet your community. Make an impact.
+            </p>
+        </section>
+
+
+        <section class="stats">
+            <article class="stat-card">
+                <h3>Total Volunteers</h3>
+                <p id="volunteer-count">0</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Upcoming Events</h3>
+                <p id="event-count">0</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Volunteer Sign-ups</h3>
+                <p id="signups-count">0</p>
+            </article>
+        </section>
+
+        <section class="panel" id="opportunities">
+            <h2>Find Volunteer Opportunities</h2>
+            <p>
+                Find an event, meet people who care, and make a
+                difference. New opportunities will appear here.
+            </p>
+            <div id="public-event-list">
+                <p>Loading opportunities...</p>
+            </div>
+        </section>
+
+<section class="panel" id="organization-account">
+    <h2>Organization Account</h2>
+    <p>Sign in or create an account to publish volunteer opportunities.</p>
+
+    <form id="organization-auth-form">
+        <label for="organization-email">Email</label>
+        <input
+            type="email"
+            id="organization-email"
+            placeholder="organization@example.com"
+            autocomplete="email"
+            required
+        >
+
+        <label for="organization-password">Password</label>
+        <input
+            type="password"
+            id="organization-password"
+            placeholder="At least 8 characters"
+            minlength="8"
+            autocomplete="current-password"
+            required
+        >
+
+        <button type="button" id="organization-signup">
+            Create Account
+        </button>
+
+        <button type="submit" id="organization-login">
+            Sign In
+        </button>
+    </form>
+
+    <p id="organization-auth-status" role="status"></p>
+
+    <button type="button" id="organization-logout" hidden>
+        Sign Out
+    </button>
+</section>
+
+        <section class="panel" id="organization-tools">
+            <h2>Organization Tools</h2>
+            <p>
+                Nonprofit organizers can create opportunities
+                to attract new volunteers.
+            </p>
+
+            <form id="event-form">
+                <label for="event-name">Opportunity Name</label>
+                <input
+                    type="text"
+                    id="event-name"
+                    placeholder="e.g. Community Park Cleanup"
+                    maxlength="150"
+                    required
+                >
+
+                <label for="event-date">Date</label>
+                <input
+                    type="date"
+                    id="event-date"
+                    required
+                >
+
+                <label for="event-location">Location</label>
+                <input
+                    type="text"
+                    id="event-location"
+                    placeholder="e.g. Central Park"
+                    maxlength="250"
+                    required
+                >
+
+                <label for="event-description">Description</label>
+                <textarea
+                    id="event-description"
+                    placeholder="What will volunteers be doing?"
+                    maxlength="5000"
+                    required
+                ></textarea>
+
+                <button type="submit">Post Opportunity</button>
+            </form>
+
+            <div id="event-list"></div>
+        </section>
+
+        <section class="panel" id="volunteers">
+            <h2>Volunteer Management</h2>
+            <p>Keep track of the people making a difference.</p>
+            <button id="add-volunteer-btn" type="button">
+                Add a Volunteer
+            </button>
+            <div id="volunteer-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>ServeHub — Connecting People with Causes</p>
+    </footer>
+
+    <!-- Load Supabase before our application code -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
+</body>
+</html>
