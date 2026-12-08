@@ -81,7 +81,7 @@ nav a:hover {
 
 .welcome {
     margin-bottom: 35px;
-    padding: 70px 35px;
+    padding: 52px 35px;;
     background: linear-gradient(135deg, #142b4a, #245b83);
     color: white;
     text-align: center;
@@ -276,7 +276,11 @@ button {
 
 button:hover {
     background: var(--primary-dark);
-    transform: translateY(-1px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
 }
 
 button:focus-visible,
@@ -349,7 +353,8 @@ form button {
     grid-template-columns: minmax(0, 1fr) minmax(230px, 0.8fr);
     gap: 16px 28px;
     align-items: start;
-    padding: 24px;
+       padding: 22px;
+    border-left: 4px solid var(--primary);
     margin: 16px 0;
     background: var(--white);
     border: 1px solid var(--border);
