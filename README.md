@@ -66,4 +66,4 @@ The project focuses on connecting organizations that need help with people who w
 
 ## Credits and Acknowledgments
 
-This project uses HTML, CSS, JavaScript, Supabase, and GitHub Pages. Additional tools and resources used during development should be acknowledged according to the applicable competition requirements.
+This project uses HTML, CSS, JavaScript, Supabase, and GitHub Pages.
